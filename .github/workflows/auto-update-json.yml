@@ -1,0 +1,76 @@
+name: Auto Update update.json
+
+on:
+  release:
+    types: [published, edited]
+
+permissions:
+  contents: write
+
+jobs:
+  update-json:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Generate update.json from release
+        env:
+          TAG_NAME: ${{ github.event.release.tag_name }}
+          BODY: ${{ github.event.release.body }}
+          HTML_URL: ${{ github.event.release.html_url }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 - << 'EOF'
+          import json, os, re
+
+          tag = os.environ["TAG_NAME"].strip()
+          ver = tag.lstrip("v")
+          parts = re.findall(r"\d+", ver)
+          if len(parts) >= 3:
+              code = int(parts[0]) * 1_000_000 + int(parts[1]) * 1_000 + int(parts[2])
+          elif len(parts) == 2:
+              code = int(parts[0]) * 1_000_000 + int(parts[1]) * 1_000
+          else:
+              code = int(parts[0]) if parts else 1
+
+          body = os.environ.get("BODY", "").strip()
+          lines = []
+          for line in body.splitlines():
+              s = line.strip()
+              if not s or s.startswith("**Full Changelog**") or s.startswith("<!--"):
+                  continue
+              s = s.lstrip("#").strip()
+              if s.lower() in ("what's new", "what's changed", "improvements & fixes", "which apk should i download?"):
+                  continue
+              if s.startswith("- ") or s.startswith("* "):
+                  s = "• " + s[2:].strip()
+              s = s.replace("**", "")
+              if not s.startswith("• ") and "VidFlix-" in s:
+                  continue
+              lines.append(s)
+          notes = "\n".join(lines[:10]) or "New update available."
+
+          repo = os.environ["REPO"]
+          base = f"https://github.com/{repo}/releases/download/{tag}"
+          data = {
+              "versionCode": code,
+              "versionName": ver,
+              "notes": notes,
+              "pageUrl": os.environ.get("HTML_URL") or f"https://github.com/{repo}/releases/tag/{tag}",
+              "apks": [
+                  {"name": "VidFlix-arm64-v8a.apk", "url": f"{base}/VidFlix-arm64-v8a.apk"},
+                  {"name": "VidFlix-armeabi-v7a.apk", "url": f"{base}/VidFlix-armeabi-v7a.apk"},
+                  {"name": "VidFlix-universal.apk", "url": f"{base}/VidFlix-universal.apk"},
+              ],
+          }
+          with open("update.json", "w", encoding="utf-8") as f:
+              json.dump(data, f, indent=2, ensure_ascii=False)
+              f.write("\n")
+          EOF
+      - name: Commit update.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add update.json
+          git diff --cached --quiet || (git commit -m "chore: update update.json for ${{ github.event.release.tag_name }}" && git push)

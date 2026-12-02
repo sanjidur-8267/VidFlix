@@ -1,20 +1,20 @@
 {
-  "versionCode": 1002003,
-  "versionName": "1.2.3",
-  "notes": "🎬 VidFlix v1.2.3 — The New Gold Standard for Android Media Downloading\n> Fast. Ad-Free. Unapologetically Clean.\n> Download videos from 95%+ of websites across the internet—without a single ad, popup, or tracker.\n> [!IMPORTANT]\n> Clean Install Notice: If you have any older version of VidFlix already installed on your device, please uninstall the previous version first before installing `v1.2.3` to ensure a clean setup and prevent signature or data conflicts.\n---\n⚡ An Open Challenge to VidMate, Snaptube & Other Downloaders\nFor years, Android users had to settle for downloaders packed with pop-up ads, fake download buttons, background battery drain, hidden trackers, and clunky WebView UIs.\nVidFlix v1.2.3 ends that era.\nWe didn’t build \"another video downloader\"—we built a flagship-grade 4K media engine, ad-free browser, private vault, and floating PiP player crafted in pure Kotlin & Jetpack Compose. Put it side-by-side against VidMate, Snaptube, or any downloader on the market—the difference is obvious in the first 5 seconds.",
-  "pageUrl": "https://github.com/sanjidur-8267/VidFlix/releases/tag/v1.2.3",
+  "versionCode": 1002004,
+  "versionName": "1.2.4",
+  "notes": "VidFlix v1.2.4 — Next-Gen Ad-Free Video, Audio & Media Suite\nVidFlix v1.2.4 refines the playback experience with a cleaner, tighter player interface alongside our zero-ad, high-speed downloading engine—built natively in Kotlin & Jetpack Compose to outperform bloated downloaders with zero ads, zero trackers, and zero compromises.\n---\nWhat's New in v1.2.4\n• Redesigned Seamless Player Seekbar: Replaced the segmented progress bar in both the Offline Video Player and Audio Mode with a bolder, lower-height continuous scrub bar—eliminating moving side gaps around the scrubber for smoother, sharper precision seeking.\n• Unified Player Options Card Polish: Removed layered visual artifacts and touch-shrink edge gaps on the Player Options card so taps and visuals align edge-to-edge cleanly across Light, Dark, Video, and Audio modes.\n• Streamlined Share Target (`Download with VidFlix`): Simplified the Android Share Sheet entry for faster, clutter-free 1-tap downloading from any app.\n• Stability & Performance Refinements: Smoother UI transitions, faster player responsiveness, and general under-the-hood improvements.\n---\nCore Features & Capabilities",
+  "pageUrl": "https://github.com/sanjidur-8267/VidFlix/releases/tag/v1.2.4",
   "apks": [
     {
       "name": "VidFlix-arm64-v8a.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.3/VidFlix-arm64-v8a.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.4/VidFlix-arm64-v8a.apk"
     },
     {
       "name": "VidFlix-armeabi-v7a.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.3/VidFlix-armeabi-v7a.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.4/VidFlix-armeabi-v7a.apk"
     },
     {
       "name": "VidFlix-universal.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.3/VidFlix-universal.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.4/VidFlix-universal.apk"
     }
   ]
 }

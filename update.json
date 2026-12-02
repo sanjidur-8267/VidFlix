@@ -1,20 +1,20 @@
 {
-  "versionCode": 1002004,
-  "versionName": "1.2.4",
-  "notes": "VidFlix v1.2.4 — Next-Gen Ad-Free Video, Audio & Media Suite\nVidFlix v1.2.4 refines the playback experience with a cleaner, tighter player interface alongside our zero-ad, high-speed downloading engine—built natively in Kotlin & Jetpack Compose to outperform bloated downloaders with zero ads, zero trackers, and zero compromises.\n---\nWhat's New in v1.2.4\n• Redesigned Seamless Player Seekbar: Replaced the segmented progress bar in both the Offline Video Player and Audio Mode with a bolder, lower-height continuous scrub bar—eliminating moving side gaps around the scrubber for smoother, sharper precision seeking.\n• Unified Player Options Card Polish: Removed layered visual artifacts and touch-shrink edge gaps on the Player Options card so taps and visuals align edge-to-edge cleanly across Light, Dark, Video, and Audio modes.\n• Streamlined Share Target (`Download with VidFlix`): Simplified the Android Share Sheet entry for faster, clutter-free 1-tap downloading from any app.\n• Stability & Performance Refinements: Smoother UI transitions, faster player responsiveness, and general under-the-hood improvements.\n---\nCore Features & Capabilities",
-  "pageUrl": "https://github.com/sanjidur-8267/VidFlix/releases/tag/v1.2.4",
+  "versionCode": 1002005,
+  "versionName": "1.2.5",
+  "notes": "🚀 What's New in VidFlix\n✨ New Features (User Requested)\n• Added top community-requested features for smoother downloading and better media management.\n• Improved link detection & multi-format download options across supported platforms.\n⚡ Speed & Performance Improvements\n• Faster video link parsing and quicker download initialization.\n• Optimized background task handling and reduced memory usage for smoother multitasking.\n• Instant data & release sync with improved caching behavior.\n🎨 UI & Experience Improvements\n• Refined dark & light theme visuals for cleaner readability and smoother transitions.",
+  "pageUrl": "https://github.com/sanjidur-8267/VidFlix/releases/tag/v1.2.5",
   "apks": [
     {
       "name": "VidFlix-arm64-v8a.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.4/VidFlix-arm64-v8a.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.5/VidFlix-arm64-v8a.apk"
     },
     {
       "name": "VidFlix-armeabi-v7a.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.4/VidFlix-armeabi-v7a.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.5/VidFlix-armeabi-v7a.apk"
     },
     {
       "name": "VidFlix-universal.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.4/VidFlix-universal.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.5/VidFlix-universal.apk"
     }
   ]
 }

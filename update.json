@@ -1,6 +1,6 @@
 {
-  "versionCode": 1002005,
-  "versionName": "1.2.5",
+  "versionCode": 1002004,
+  "versionName": "1.2.4",
   "notes": "VidFlix v1.2.4 — Next-Gen Ad-Free Video, Audio & Media Suite\nVidFlix v1.2.4 refines the playback experience with a cleaner, tighter player interface alongside our zero-ad, high-speed downloading engine—built natively in Kotlin & Jetpack Compose to outperform bloated downloaders with zero ads, zero trackers, and zero compromises.\n---\nWhat's New in v1.2.4\n• Redesigned Seamless Player Seekbar: Replaced the segmented progress bar in both the Offline Video Player and Audio Mode with a bolder, lower-height continuous scrub bar—eliminating moving side gaps around the scrubber for smoother, sharper precision seeking.\n• Unified Player Options Card Polish: Removed layered visual artifacts and touch-shrink edge gaps on the Player Options card so taps and visuals align edge-to-edge cleanly across Light, Dark, Video, and Audio modes.\n• Streamlined Share Target (`Download with VidFlix`): Simplified the Android Share Sheet entry for faster, clutter-free 1-tap downloading from any app.\n• Stability & Performance Refinements: Smoother UI transitions, faster player responsiveness, and general under-the-hood improvements.\n---\nCore Features & Capabilities",
   "pageUrl": "https://github.com/sanjidur-8267/VidFlix/releases/tag/v1.2.4",
   "apks": [

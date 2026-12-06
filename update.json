@@ -1,20 +1,20 @@
 {
-  "versionCode": 1002005,
-  "versionName": "1.2.5",
-  "notes": "🚀 What's New in VidFlix\n✨ New Features (User Requested)\n• Added top community-requested features for smoother downloading and better media management.\n• Improved link detection & multi-format download options across supported platforms.\n⚡ Speed & Performance Improvements\n• Faster video link parsing and quicker download initialization.\n• Optimized background task handling and reduced memory usage for smoother multitasking.\n• Instant data & release sync with improved caching behavior.\n🎨 UI & Experience Improvements\n• Refined dark & light theme visuals for cleaner readability and smoother transitions.",
-  "pageUrl": "https://github.com/sanjidur-8267/VidFlix/releases/tag/v1.2.5",
+  "versionCode": 1002006,
+  "versionName": "1.2.6",
+  "notes": "New & Improved\nYouTube & Home Experience\n• Subscriptions Tab & Sign-In Prompt: Added a dedicated Subscriptions feed with chronological uploads and a clean Sign in prompt when logged out instead of an error screen.\n• Working YouTube Comments: Fixed real YouTube comment posting (including multi-account channel support) and added one-tap auto-focus with keyboard popup on the comment input box.\n• Unlimited Up Next Queue: Removed queue loading limits so related videos load continuously as you scroll.\n• YouTube-Style Transitions: Smooth crossfade and glide animations when switching between videos or navigating back to Home.\n• Polished Header & Navigation: Updated the Home header logo sizing and balanced the bottom bar Settings icon to match all other tabs.\nMusic & Video Player\n• VLC-Style 10-Band Equalizer: Upgraded to a full 10-band vertical equalizer (`60Hz–16kHz`) with Preamp, Bass Boost, and 18 official VLC presets.\n• Persistent Equalizer Across Sessions & Popup: Your EQ settings now stay active across all songs, videos, floating popup, mini-player, and Home without needing to re-enable them.",
+  "pageUrl": "https://github.com/sanjidur-8267/VidFlix/releases/tag/v1.2.6",
   "apks": [
     {
       "name": "VidFlix-arm64-v8a.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.5/VidFlix-arm64-v8a.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.6/VidFlix-arm64-v8a.apk"
     },
     {
       "name": "VidFlix-armeabi-v7a.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.5/VidFlix-armeabi-v7a.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.6/VidFlix-armeabi-v7a.apk"
     },
     {
       "name": "VidFlix-universal.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.5/VidFlix-universal.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.6/VidFlix-universal.apk"
     }
   ]
 }

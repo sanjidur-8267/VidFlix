@@ -1,7 +1,7 @@
 {
   "versionCode": 1002007,
   "versionName": "1.2.7",
-  "notes": "New update available.",
+  "notes": "What's New in This Release\nNew Tools Section\n• All-in-One Tools Hub: Added a dedicated Tools section for power users, featuring:\n• Videos Playlist: Queue, manage, and play offline/online video playlists with real thumbnails.\n• Music Playlist: Download and play MP3 320K & audio mixes with embedded album artwork/thumbnails.\n• Bulk Download: Batch download multiple video or audio links at once with live progress notifications.\n• .torrent Download: Built-in support for downloading via `.torrent` files and `magnet:` links with single-line live speed & progress notifications.\nSecurity & Compatibility\n• Play Protect Friendly: Removed unnecessary high-risk permissions (`REQUEST_INSTALL_PACKAGES`, `SYSTEM_ALERT_WINDOW`, `MANAGE_EXTERNAL_STORAGE`) so the APK installs cleanly without false Play Protect warnings.\n• Browser-Based App Updates: App updates now open the release download link directly in your browser without requiring extra \"Install unknown apps\" permissions.",
   "pageUrl": "https://github.com/sanjidur-8267/VidFlix/releases/tag/v1.2.7",
   "apks": [
     {

@@ -1,20 +1,20 @@
 {
-  "versionCode": 1002008,
-  "versionName": "1.2.8",
-  "notes": "🚀 VidFlix v1.2.8\nThis release combines all major features, UI refinements, and bug fixes from v1.2.7 and v1.2.8.\n✨ What's New in v1.2.8\n• Smart Codec Tabs (`H264`, `VP9`, `AV1`, `H265`): Quick codec selector inside the download sheet so you can switch codecs with a single tap and less scrolling, showing accurate real stream info.\n• Synced Codec Preference: Your Preferred video codec setting in Settings now automatically selects the matching default codec tab in the download sheet.\n• Offline Player Fullscreen Resize (`Fit` / `Zoom` / `Fill`): Added a resize mode toggle in landscape mode so you can watch offline videos edge-to-edge without black bars.\n• More Formats Sheet Fix: Fixed the bottom sheet shrinking when tapping More formats, keeping all quality and format options clearly visible.\n• YouTube Watch History & Watch Later Account Sync: Fixed Watch History syncing when watching videos from the app and synced Watch Later directly with your signed-in YouTube account.\n• New Tools Section:\n• Videos Playlist: Create and play custom video playlists with real thumbnails.",
-  "pageUrl": "https://github.com/sanjidur-8267/VidFlix/releases/tag/v1.2.8",
+  "versionCode": 1,
+  "versionName": "decoder-v1",
+  "notes": "New update available.",
+  "pageUrl": "https://github.com/sanjidur-8267/VidFlix/releases/tag/decoder-v1",
   "apks": [
     {
       "name": "VidFlix-arm64-v8a.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.8/VidFlix-arm64-v8a.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/decoder-v1/VidFlix-arm64-v8a.apk"
     },
     {
       "name": "VidFlix-armeabi-v7a.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.8/VidFlix-armeabi-v7a.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/decoder-v1/VidFlix-armeabi-v7a.apk"
     },
     {
       "name": "VidFlix-universal.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.8/VidFlix-universal.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/decoder-v1/VidFlix-universal.apk"
     }
   ]
 }

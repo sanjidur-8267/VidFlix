@@ -1,20 +1,20 @@
 {
-  "versionCode": 1002011,
-  "versionName": "1.2.11",
+  "versionCode": 1002012,
+  "versionName": "1.2.12",
   "notes": "New update available.",
-  "pageUrl": "https://github.com/sanjidur-8267/VidFlix/releases/tag/v1.2.11",
+  "pageUrl": "https://github.com/sanjidur-8267/VidFlix/releases/tag/v1.2.12",
   "apks": [
     {
       "name": "VidFlix-arm64-v8a.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.11/VidFlix-arm64-v8a.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.12/VidFlix-arm64-v8a.apk"
     },
     {
       "name": "VidFlix-armeabi-v7a.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.11/VidFlix-armeabi-v7a.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.12/VidFlix-armeabi-v7a.apk"
     },
     {
       "name": "VidFlix-universal.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.11/VidFlix-universal.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.12/VidFlix-universal.apk"
     }
   ]
 }

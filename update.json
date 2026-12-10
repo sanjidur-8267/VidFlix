@@ -1,20 +1,20 @@
 {
-  "versionCode": 100208,
-  "versionName": "1.2.8",
-  "notes": "New update available.",
-  "pageUrl": "https://github.com/sanjidur-8267/VidFlix/releases/tag/v1.2.12",
+  "versionCode": 1002009,
+  "versionName": "1.2.9",
+  "notes": "✨ What's New in v1.2.9\n🎵 Batch Video to Audio Converter (Tools Hub)\n• Convert one or multiple videos at once from your device storage or downloaded library into MP3 (320K / 192K / 128K) or instant lossless M4A.\n• Automatically saves converted tracks into a `Music` subfolder inside your configured storage location (supports default memory, Android 10+ MediaStore, and custom SAF/SD card folders).\n• Converted tracks persist in your Converted Audio list and Library for instant one-tap playback.\n✂️ Offline Video & Audio Trimmer / Cutter (Tools Hub)\n• Cut clips from any local video or audio file with a `RangeSlider` and no re-encoding (lossless `MP4` / `M4A` / `WebM` via `MediaMerger`).\n• Toggle Audio Only (M4A Clip) when trimming videos to create ringtones or audio snippets.\n• Smooth, strictly monotonic conversion & trim progress indicator.\n📲 Share & Open With Local Media Playback",
+  "pageUrl": "https://github.com/sanjidur-8267/VidFlix/releases/tag/v1.2.9",
   "apks": [
     {
       "name": "VidFlix-arm64-v8a.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.12/VidFlix-arm64-v8a.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.9/VidFlix-arm64-v8a.apk"
     },
     {
       "name": "VidFlix-armeabi-v7a.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.12/VidFlix-armeabi-v7a.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.9/VidFlix-armeabi-v7a.apk"
     },
     {
       "name": "VidFlix-universal.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.12/VidFlix-universal.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.9/VidFlix-universal.apk"
     }
   ]
 }

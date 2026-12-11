@@ -1,20 +1,20 @@
 {
-  "versionCode": 1002009,
-  "versionName": "1.2.9",
-  "notes": "✨ What's New in v1.2.9\n🎵 Batch Video to Audio Converter (Tools Hub)\n• Convert one or multiple videos at once from your device storage or downloaded library into MP3 (320K / 192K / 128K) or instant lossless M4A.\n• Automatically saves converted tracks into a `Music` subfolder inside your configured storage location (supports default memory, Android 10+ MediaStore, and custom SAF/SD card folders).\n• Converted tracks persist in your Converted Audio list and Library for instant one-tap playback.\n✂️ Offline Video & Audio Trimmer / Cutter (Tools Hub)\n• Cut clips from any local video or audio file with a `RangeSlider` and no re-encoding (lossless `MP4` / `M4A` / `WebM` via `MediaMerger`).\n• Toggle Audio Only (M4A Clip) when trimming videos to create ringtones or audio snippets.\n• Smooth, strictly monotonic conversion & trim progress indicator.\n📲 Share & Open With Local Media Playback",
-  "pageUrl": "https://github.com/sanjidur-8267/VidFlix/releases/tag/v1.2.9",
+  "versionCode": 1003000,
+  "versionName": "1.3.0",
+  "notes": "VidGrab v1.3.0\nA design, theme, and stability update focused on consistent dynamic theming across every screen and smoother everyday usability.\n---\nDynamic Theme & Dark Mode Polish\n• Unified Dynamic Theming: Replaced remaining hardcoded navy/slate dark colors across screens, dialogs, bottom sheets, and loading shimmers with dynamic `MaterialTheme.colorScheme` tokens.\n• True Dark & OLED Consistency: Selecting Dark or Real Black (OLED) now applies cleanly across Home, Browser, Library, Player, Tools, Settings, Onboarding, Update Prompt, and Download Sheets without unintended blue tints.\n• Full Material You & Accent Support: Wallpaper-based dynamic colors and custom accents now adapt consistently across all pages.\nDesign & UI Refinements\n• Browser Download Detector Positioning: Raised the default resting position of the floating download detector button (`76.dp` bottom clearance) and clamped downward drag bounds so it stays clear of bottom controls while still moving freely upward and horizontally.\n• Refined Surface & Component Styling: Updated navigation, settings, dialogs, and sheet surfaces for cleaner contrast and visual consistency in both light and dark modes.",
+  "pageUrl": "https://github.com/sanjidur-8267/VidFlix/releases/tag/v1.3.0",
   "apks": [
     {
       "name": "VidFlix-arm64-v8a.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.9/VidFlix-arm64-v8a.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.3.0/VidFlix-arm64-v8a.apk"
     },
     {
       "name": "VidFlix-armeabi-v7a.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.9/VidFlix-armeabi-v7a.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.3.0/VidFlix-armeabi-v7a.apk"
     },
     {
       "name": "VidFlix-universal.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.2.9/VidFlix-universal.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.3.0/VidFlix-universal.apk"
     }
   ]
 }

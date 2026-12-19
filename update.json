@@ -1,20 +1,20 @@
 {
-  "versionCode": 1003001,
-  "versionName": "1.3.1",
-  "notes": "🚀 VidFlix v1.3.1 — The Complete Ad-Free YouTube Alternative\nVidFlix v1.3.1 brings the full YouTube experience into a fast, clean, and ad-free native app — combining personalized feeds, Shorts, background audio, floating popups, and high-speed downloads in one place.\n---\n✨ What's New & Highlights in v1.3.1\n📺 Complete YouTube Experience (Ad-Free)\n• Personalized \"For You\" Feed: Sign in with your YouTube account to browse your real YouTube Home feed, Subscriptions, and channel updates.\n• Category Tabs: Explore curated feeds across For You, Subscriptions, Music, Podcasts, Trending, Gaming, Movies, News, and Live.\n• Ad-Free Native Playback: Watch videos and Shorts smoothly in the native player without pre-roll or mid-roll YouTube ads.\n🎬 Enhanced Reels / Shorts Experience\n• Home Shorts Shelf & Full-Screen Feed: Discover Shorts right on the Home screen and swipe through fresh, non-repeating Shorts every time you open the Shorts tab.",
-  "pageUrl": "https://github.com/sanjidur-8267/VidFlix/releases/tag/v1.3.1",
+  "versionCode": 1003002,
+  "versionName": "1.3.2",
+  "notes": "What's New in Version 1.3.2\n• Redesigned the app UI with a fresh, modern look.\n• Improved overall app performance.\n• Enhanced the ad-free YouTube viewing experience.\n• Added Picture-in-Picture (PiP) mode.\n• Improved app exit experience.\n• Updated layouts and visual elements.\n• Improved stability and reliability.\n• Fixed minor bugs and optimized the app.",
+  "pageUrl": "https://github.com/sanjidur-8267/VidFlix/releases/tag/v1.3.2",
   "apks": [
     {
       "name": "VidFlix-arm64-v8a.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.3.1/VidFlix-arm64-v8a.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.3.2/VidFlix-arm64-v8a.apk"
     },
     {
       "name": "VidFlix-armeabi-v7a.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.3.1/VidFlix-armeabi-v7a.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.3.2/VidFlix-armeabi-v7a.apk"
     },
     {
       "name": "VidFlix-universal.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.3.1/VidFlix-universal.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.3.2/VidFlix-universal.apk"
     }
   ]
 }

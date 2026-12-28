@@ -1,20 +1,20 @@
 {
-  "versionCode": 1003003,
-  "versionName": "1.3.3",
-  "notes": "VidFlix v1.3.3\nUI & UX Updates\n• UI Refinements: Polished visual design across screens for a cleaner, more consistent experience.\n• Reels Comment & Reply Feedback: Updated Reels comment and reply composer to use the unified `MorphingFlowLoader` and added floating toast feedback on comment/reply actions.\n• My Files Scan Feedback: Added a loading indicator (`Scanning…`) when scanning for downloaded files.\nVideo Playback & Performance\n• Super-Fast Video Playback: Improved video startup and playback responsiveness for faster, smoother streaming.\n• Stability & Performance: Optimized background database batching during media folder scans to eliminate list flicker and improve overall app stability and responsiveness.\nBug Fixes\n• Browser YouTube Landscape Fix: Fixed landscape orientation and playback issues when playing YouTube videos inside the in-app browser.",
-  "pageUrl": "https://github.com/sanjidur-8267/VidFlix/releases/tag/v1.3.3",
+  "versionCode": 1003004,
+  "versionName": "1.3.4",
+  "notes": "VidFlix v1.3.4\nA major update introducing a brand-new built-in Video & Audio Player, a modern Glass UI design, an overhauled categorized Browser Sites section, user-requested improvements, bug fixes, and stability enhancements.\n---\nNewly Added Video & Audio Player\n• Built-in Media Player: Smooth playback for both local and online videos, plus an Audio Ambient theme for music/audio playback.\n• Intuitive Gesture Controls: Swipe left/right for brightness & volume, horizontal swipe to seek, double-tap to skip, long-press for hold speed, and pinch-to-zoom with aspect ratio/resize mode switching.\n• 10-Band Equalizer & Bass Boost: Built-in 10-band equalizer with preamp and persistent settings across sessions.\n• Picture-in-Picture (PiP) & Background Play: Seamless Auto-PiP, floating/system PiP support, and background audio playback toggle.\n• Subtitles & Track Selection: Import external subtitle files and switch audio/subtitle tracks on the fly.\n• Playback Controls: Playback speed selector, sleep timer, and queue management.",
+  "pageUrl": "https://github.com/sanjidur-8267/VidFlix/releases/tag/v1.3.4",
   "apks": [
     {
       "name": "VidFlix-arm64-v8a.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.3.3/VidFlix-arm64-v8a.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.3.4/VidFlix-arm64-v8a.apk"
     },
     {
       "name": "VidFlix-armeabi-v7a.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.3.3/VidFlix-armeabi-v7a.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.3.4/VidFlix-armeabi-v7a.apk"
     },
     {
       "name": "VidFlix-universal.apk",
-      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.3.3/VidFlix-universal.apk"
+      "url": "https://github.com/sanjidur-8267/VidFlix/releases/download/v1.3.4/VidFlix-universal.apk"
     }
   ]
 }
